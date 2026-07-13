@@ -1,0 +1,22 @@
+# Data (large raw file — download instructions in data/README.md)
+data/*.csv
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
